@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <footer>
+        <div class="row px-5">
+            <% footerData.forEach(item => { %>
+                <div class="col-3 footer mt-2 px-5">
+                    <h4><%= item.heading %></h4>
+                    <ul>
+                        <% item.Links.forEach(link => { %>
+                            <li><%= link %></li>
+                        <% }) %>
+                    </ul>
+                </div>
+            <% }) %>
+
+            <hr>
+            <div class="col-12 text-center mt-3">
+                <p>&copy; 2025 BookHaven. All rights reserved made with ❤️ for book lover everywhere.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

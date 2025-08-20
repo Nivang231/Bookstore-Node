@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    overflow-x:hidden ;
+}
+
+
+footer {
+    height: 250px;
+    background-color: black;
+    color: white;
+    font-weight: bolder;
+    font-size: 15px;
+
+}
+
+.footer h4 {
+    color: rgb(255, 128, 0);
+}
+
+.nav-1 {
+    position: sticky;
+    /* width: 100%; */
+    top: 0;
+    background-image: linear-gradient(135deg, #ABDCFF 10%, #0396FF 100%);
+    z-index: 999;
+}
+
+.sec-1 {
+    height: 600px;
+    background-image: url('https://img.freepik.com/premium-photo/educational-concept-books-blue_387680-275.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.sec-1 h1{
+    color: cornsilk;
+    margin-top: 70px;
+    font-size: 60px;
+}
+
+.sec-1a {
+    /* height: 700px; */
+    background-image: linear-gradient(135deg, #FFCF71 10%, #2376DD 100%);
+    /* position: absolute; */
+}
+
+.sec-1b {
+    background-image: linear-gradient(177.6deg, rgba(20, 0, 113, 1) 15.3%, rgba(1, 0, 62, 1) 91.3%);
+}
+
+.sec-2 {
+    /* background-image: linear-gradient( 135deg, #F0FF00 10%, #58CFFB 100%); */
+    background-image: linear-gradient(135deg, #3B2667 10%, #BC78EC 100%);
+}
+
+.box {
+    background: #D38312;
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #A83279, #D38312);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #A83279, #D38312);
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    margin-left: 250px;
+    height: 400px;
+    margin-top: 50px;
+
+}
+.box img{
+    height: 100px;
+    width: 100px;
+    margin-top: 30%;
+    margin-left: 35%;
+    border-radius: 10px;
+}
+
+.sec-2b{
+    background: #83a4d4;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #b6fbff, #83a4d4);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #b6fbff, #83a4d4); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.sec-2b .div{
+    background: #70e1f5;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #ffd194, #70e1f5);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #ffd194, #70e1f5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+border-radius: 8px;
+
+padding: 10px 20px;
+
+}
+
+.sec-3{
+    background: #780206;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #061161, #780206);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #061161, #780206); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+
+.form{
+   box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    padding: 5px 10px;
+    text-align: center;
+    background: #C33764;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #1D2671, #C33764);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #1D2671, #C33764); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+color: white;
+}
+
+.form p{
+    font-weight: bold;
+    font-size: 20px;
+}
+.form input {
+    padding: 10px 20px;
+    background-color: rgb(236, 233, 233);
+    border-radius: 10px;
+    width: 80%;
+}
+
+.form textarea{
+    background-color: rgb(236, 233, 233);
+    border-radius: 10px;
+    width: 80%;
+}
+
+.contact{
+   
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    font-size: 20px;
+    background: #C33764;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to left, #1D2671, #C33764);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to left, #1D2671, #C33764); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+color: white;
+   
+}
+
+.sec-4{
+    background: #FBD3E9;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #BB377D, #FBD3E9);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #BB377D, #FBD3E9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+
+.card-1{
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+
+.card-1:hover{
+    transform: scale(1.05);
+}
+
+select:hover{
+    background-color: #7dc7fc;
+    
+}

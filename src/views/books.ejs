@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <%- include('globals/head') %>
+</head>
+
+<body>
+     <%- include('globals/header') %>
+
+
+          <section class="sec-4 py-5 text-light">
+               <div class="row">
+                    <h1 class="col-12 text-center mt-5 fw-bolder fst-italic">ᴅɪꜱᴄᴏᴠᴇʀ ᴀᴍᴀᴢɪɴɢ ʙᴏᴏᴋꜱ</h1>
+                    <p class="col-12 text-center mt-3 fw-bold fst-italic">𝕷𝖔𝖗𝖊𝖒 𝖎𝖕𝖘𝖚𝖒 𝖉𝖔𝖑𝖔𝖗, 𝖘𝖎𝖙
+                         𝖆𝖒𝖊𝖙 𝖈𝖔𝖓𝖘𝖊𝖈𝖙𝖊𝖙𝖚𝖗 𝖆𝖉𝖎𝖕𝖎𝖘𝖎𝖈𝖎𝖓𝖌 𝖊𝖑𝖎𝖙. 𝕬𝖕𝖊𝖗𝖎𝖆𝖒 𝖉𝖔𝖑𝖔𝖗𝖊
+                         𝖓𝖔𝖇𝖎𝖘 𝖘𝖆𝖊𝖕𝖊 𝖉𝖎𝖌𝖓𝖎𝖘𝖘𝖎𝖒𝖔𝖘 𝖔𝖉𝖎𝖙 𝖛𝖔𝖑𝖚𝖕𝖙𝖆𝖙𝖊𝖘.</p>
+               </div>
+          </section>
+
+          <section class="sec-4a py-5 ">
+               <div class="row">
+                    <div class="text-center text-light col-12">
+                         <input type="email" placeholder="Search by title, author or keyword..."
+                              class="col-3 rounded-pill py-2 px-2 mx-3">
+                         <button class="btn btn-warning rounded-pill">Subscribe</button>
+                    </div>
+
+                    <div class="col-3 mt-3">
+                         <p>Geners</p>
+                         <select class="form-select" aria-label="Default select example">
+                              <option selected>All Geners</option>
+                              <option value="1">Fiction</option>
+                              <option value="2">Mystery</option>
+                              <option value="3">Romance</option>
+                              <option value="3">Science Fiction</option>
+                              <option value="3">Fantasy</option>
+                              <option value="3">Non-Fiction</option>
+                              <option value="3">Biography</option>
+                              <option value="3">History</option>
+                         </select>
+                    </div>
+                    <div class="col-3 mt-3">
+                         <p>Price Range</p>
+                         <select class="form-select" aria-label="Default select example">
+                              <option selected>Any Price</option>
+                              <option value="1">Under $15</option>
+                              <option value="2">$15-$25</option>
+                              <option value="3">$25-$35</option>
+                              <option value="3">Over $35</option>
+                         </select>
+                    </div>
+                    <div class="col-3 mt-3">
+                         <p>Rating</p>
+                         <select class="form-select" aria-label="Default select example">
+                              <option selected> Any Rating</option>
+                              <option value="1">4+ Rating</option>
+                              <option value="2">3+ Rating</option>
+                              <option value="3">2+ Rating</option>
+                         </select>
+                    </div>
+                    <div class="col-3 mt-3">
+                         <p>Availability</p>
+                         <select class="form-select" aria-label="Default select example">
+                              <option selected> All Books</option>
+                              <option value="1">In Stocks</option>
+                              <option value="2">Pre-Order</option>
+                              <option value="3">BestSellers</option>
+                              <option value="3">New Releases</option>
+                         </select>
+                    </div>
+               </div>
+          </section>
+
+          <section class="sec-4b">
+               <div class="row">
+                    <div class="col-4 ms-3 ">
+                         <h2>All Books</h2>
+                         <p>Showing 1-12 of 2,847 results</p>
+                    </div>
+               </div>
+               <div class="container">
+                    <div class="row d-flex justify-content-between m-0 p-0 g-2">
+                         <% book.forEach(item=> { %>
+                              <div class=" card-1 card m-0 p-0 mt-3 mb-3" style="width: 18rem;">
+                                   <img src="images/<%= item.image %>" class="card-img-top" alt="...">
+                                   <div class="card-body text-center book">
+                                        <h5 class="card-title">
+                                             <%= item.name %>
+                                        </h5>
+                                        <p class="card-text">
+                                             <%= item.author %>
+                                        </p>
+                                        <p class="card-text">
+                                             <%= item.rate %>
+                                        </p>
+                                        <p class="card-text">
+                                             <%= item.price %>
+                                        </p>
+                                        <p class="card-text">
+                                             <del>
+                                                  <%= item.mktprice %>
+                                             </del>
+                                        </p>
+                                        <a href="#" class="btn btn-transparent border-warning button-1">
+                                             <%= item.btn1 %>
+                                        </a>
+                                        <a href="#" class="btn btn-warning button-1">
+                                             <%= item.btn2 %>
+                                        </a>
+                                   </div>
+                              </div>
+                              <% }) %>
+
+                    </div>
+               </div>
+
+          </section>
+
+          <%- include('globals/footer', { footerData: footerData }) %>
+</body>
+
+</html>
