@@ -6,27 +6,29 @@
 </head>
 
 <body>
-   <%- include('globals/header') %>
+   <div id="loader"></div>
+   <div id="content" style="display: none;">
+      <%- include('globals/header') %>
 
-      <section class="sec-3 py-5">
-         <div class="row text-light">
-            <div class="col-12">
-               <h1 class="fw-bolder text-center mt-4">𝒢𝑒𝓉 𝐼𝓃 𝒯𝑜𝓊𝒸𝒽</h1>
-               <p class="col-8  offset-2 text-center mt-4">
-                  𝐿𝑜𝓇𝑒𝓂 𝒾𝓅𝓈𝓊𝓂 𝒹𝑜𝓁𝑜𝓇 𝓈𝒾𝓉 𝒶𝓂𝑒𝓉 𝒸𝑜𝓃𝓈𝑒𝒸𝓉𝑒𝓉𝓊𝓇 𝒶𝒹𝒾𝓅𝒾𝓈𝒾𝒸𝒾𝓃𝑔
-                  𝑒𝓁𝒾𝓉. 𝑅𝑒𝓅𝑒𝓁𝓁𝑒𝓃𝒹𝓊𝓈 𝓃𝑒𝓆𝓊𝑒 𝒶𝓃𝒾𝓂𝒾 𝑒𝑜𝓈 𝓅𝑒𝓇𝒻𝑒𝓇𝑒𝓃𝒹𝒾𝓈
-                  𝓁𝒶𝓊𝒹𝒶𝓃𝓉𝒾𝓊𝓂 𝓈𝒾𝓉, 𝒾𝓁𝓁𝓊𝓂 𝒹𝒾𝒸𝓉𝒶, 𝓉𝑜𝓉𝒶𝓂 𝓈𝒾𝓃𝓉 𝓋𝑒𝓃𝒾𝒶𝓂 𝑒𝓍 𝒸𝓊𝓂
-                  𝒹𝑒𝓁𝑒𝓃𝒾𝓉𝒾 𝑒𝒶𝓇𝓊𝓂 𝓇𝒶𝓉𝒾𝑜𝓃𝑒 𝒹𝑒𝒷𝒾𝓉𝒾𝓈 𝓅𝓇𝒶𝑒𝓈𝑒𝓃𝓉𝒾𝓊𝓂 𝒶𝓉 𝓃𝑜𝒷𝒾𝓈
-                  𝓈𝒶𝓅𝒾𝑒𝓃𝓉𝑒.
-               </p>
+         <section class="sec-3 py-5">
+            <div class="row text-light">
+               <div class="col-12">
+                  <h1 class="fw-bolder text-center mt-4">𝒢𝑒𝓉 𝐼𝓃 𝒯𝑜𝓊𝒸𝒽</h1>
+                  <p class="col-8  offset-2 text-center mt-4">
+                     𝐿𝑜𝓇𝑒𝓂 𝒾𝓅𝓈𝓊𝓂 𝒹𝑜𝓁𝑜𝓇 𝓈𝒾𝓉 𝒶𝓂𝑒𝓉 𝒸𝑜𝓃𝓈𝑒𝒸𝓉𝑒𝓉𝓊𝓇 𝒶𝒹𝒾𝓅𝒾𝓈𝒾𝒸𝒾𝓃𝑔
+                     𝑒𝓁𝒾𝓉. 𝑅𝑒𝓅𝑒𝓁𝓁𝑒𝓃𝒹𝓊𝓈 𝓃𝑒𝓆𝓊𝑒 𝒶𝓃𝒾𝓂𝒾 𝑒𝑜𝓈 𝓅𝑒𝓇𝒻𝑒𝓇𝑒𝓃𝒹𝒾𝓈
+                     𝓁𝒶𝓊𝒹𝒶𝓃𝓉𝒾𝓊𝓂 𝓈𝒾𝓉, 𝒾𝓁𝓁𝓊𝓂 𝒹𝒾𝒸𝓉𝒶, 𝓉𝑜𝓉𝒶𝓂 𝓈𝒾𝓃𝓉 𝓋𝑒𝓃𝒾𝒶𝓂 𝑒𝓍 𝒸𝓊𝓂
+                     𝒹𝑒𝓁𝑒𝓃𝒾𝓉𝒾 𝑒𝒶𝓇𝓊𝓂 𝓇𝒶𝓉𝒾𝑜𝓃𝑒 𝒹𝑒𝒷𝒾𝓉𝒾𝓈 𝓅𝓇𝒶𝑒𝓈𝑒𝓃𝓉𝒾𝓊𝓂 𝒶𝓉 𝓃𝑜𝒷𝒾𝓈
+                     𝓈𝒶𝓅𝒾𝑒𝓃𝓉𝑒.
+                  </p>
+               </div>
             </div>
-         </div>
-      </section>
+         </section>
 
-      <section class="sec-3a">
-         <div class="row p-5 g-1" style="display: flex;justify-content: space-evenly;" >
-            <div class=" form col-lg-5 ">
-               
+         <section class="sec-3a">
+            <div class="row p-5 g-1" style="display: flex;justify-content: space-evenly;">
+               <div class=" form col-lg-5 ">
+
                   <p> First Name:</p> <input type="text">
                   <p>Last Name:</p> <input type="text">
 
@@ -37,12 +39,12 @@
                   <p>Message:</p>
                   <textarea name="" id=""></textarea>
                   <p><input type="submit"></p>
-               
-            </div>
-            <!-- <div class="col-lg-1"></div> -->
 
-            <div class=" contact col-lg-5 py-4">
-            
+               </div>
+               <!-- <div class="col-lg-1"></div> -->
+
+               <div class=" contact col-lg-5 py-4">
+
                   <p> ✉️ 𝙴𝚖𝚊𝚒𝚕: @𝚋𝚘𝚘𝚔𝚑𝚊𝚟𝚎𝚗@𝚐𝚖𝚊𝚒𝚕.𝚌𝚘𝚖</𝚙>
                   <p>📞 𝙲𝚊𝚕𝚕 𝚄𝚜: +𝟿𝟷 𝟿𝟾𝟽𝟼𝟻𝟺𝟹𝟸𝟷𝟶</𝚙>
                   <p> 📌 𝚅𝚒𝚜𝚒𝚝 𝚄𝚜: 𝙱𝚘𝚘𝚔𝙷𝚊𝚟𝚎𝚗 𝙷𝚎𝚊𝚍𝚚𝚞𝚊𝚛𝚝𝚎𝚛𝚜<br>
@@ -50,11 +52,12 @@
                      𝙱𝚘𝚘𝚔 𝙲𝚒𝚝𝚢, 𝙱𝙲 𝟷𝟸𝟹𝟺𝟻<br>
                      𝙸𝚗𝚍𝚒𝚊.
                   </p>
+               </div>
             </div>
-         </div>
-      </section>
+         </section>
 
-      <%- include('globals/footer', { footerData: footerData }) %>
+         <%- include('globals/footer', { footerData: footerData }) %>
+   </div>
 </body>
 
 </html>

@@ -3,74 +3,83 @@
 </head>
 
 <body>
-    <%- include('globals/header') %>
+    <div id="loader"></div>
+    <div id="content" style="display: none;">
+        <%- include('globals/header') %>
 
-    <!-- <p><a href="/books">Browse Books</a></p> -->
-    <section class="sec-1 text-center py-5 ">
-            <h1 class="fw-bolder "><u>𝒲𝑒𝓁𝒸𝑜𝓂𝑒 𝓉𝑜 𝐵𝑜𝑜𝓀𝐻𝒶𝓋𝑒𝓃 </u> 📚</h1>
 
-        </section>
-        <section class="sec-1a py-3">
- 
-            <h2 class="text-center col-12  fs-1 fw-bolder">Featured Books</h2>
-            <div class="container">
-                <div class="row">
-                <div class=" col-lg-4" >
-                    <div class="card">
-                    <img class="" src="https://m.media-amazon.com/images/I/718Q61qxGSL._UF350,350_QL50_.jpg" class="card-img-top" alt="...">
-                    <div class="card-body text-center">
-                        <h5 class="card-title fw-bolder ">The Midnight Library</h5>
-                        <p class="card-text ">By Matt Haig</p>
+
+            <section class="sec-1 text-center py-5 ">
+                <h1 class="fw-bolder "><u>𝒲𝑒𝓁𝒸𝑜𝓂𝑒 𝓉𝑜 𝐵𝑜𝑜𝓀𝐻𝒶𝓋𝑒𝓃 </u> 📚</h1>
+
+            </section>
+            <section class="sec-1a py-3">
+
+                <h2 class="text-center col-12  fs-1 fw-bolder">Featured Books</h2>
+                <div class="container">
+                    <div class="row">
+                        <div class=" col-lg-4">
+                            <div class="card">
+                                <img class="" src="https://m.media-amazon.com/images/I/718Q61qxGSL._UF350,350_QL50_.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bolder ">The Midnight Library</h5>
+                                    <p class="card-text ">By Matt Haig</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item text-success text-center fw-bold">$24.99</li>
+                                </ul>
+                            </div>
+                        </div>
+
+
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <img src="https://m.media-amazon.com/images/I/81zD9kaVW9L._UF1000,1000_QL80_.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bolder">Project Hail Mary </h5>
+                                    <p class="card-text">by Andy Weir</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item text-success text-center fw-bold">$27.99</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+
+                        <div class=" col-lg-4">
+                            <div class="card">
+                                <img src="https://m.media-amazon.com/images/I/81LscKUplaL._UF1000,1000_QL80_.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bolder ">The Seven Husbands of Evelyn Hugo</h5>
+                                    <p class="card-text">by Taylor Jenkins Reid</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item text-success text-center fw-bold">$22.70</li>
+                                </ul>
+
+                            </div>
+                        </div>
                     </div>
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item text-success text-center fw-bold">$24.99</li>
-                    </ul>
+            </section>
+
+            <section class="sec-1b py-4">
+                <div class="row text-light">
+                    <p class="text-center col-12 mt-5 fs-1 fw-bolder">Stay Updated</p>
+                    <p class="col-12 text-center fs-4 fw-bold text-warning fst-italic">Get the latest book, author
+                        recommendation in your inbox.</p>
+                    <div class="text-center text-light ">
+                        <input type="email" placeholder="Enter your Email" class="col-3 rounded-pill py-2 px-2 mx-3">
+                        <button class="btn btn-primary rounded-pill">Subscribe</button>
                     </div>
                 </div>
+            </section>
 
-
-                <div class="col-lg-4" >
-                    <div class="card">
-                    <img src="https://m.media-amazon.com/images/I/81zD9kaVW9L._UF1000,1000_QL80_.jpg" class="card-img-top" alt="...">
-                    <div class="card-body text-center">
-                        <h5 class="card-title fw-bolder">Project Hail Mary </h5>
-                        <p class="card-text">by Andy Weir</p>
-                    </div>
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item text-success text-center fw-bold">$27.99</li>
-                    </ul>
-                    </div>
-                    
-                </div>
-
-
-                <div class=" col-lg-4">
-                    <div class="card">
-                    <img  src="https://m.media-amazon.com/images/I/81LscKUplaL._UF1000,1000_QL80_.jpg" class="card-img-top" alt="...">
-                    <div class="card-body text-center">
-                        <h5 class="card-title fw-bolder ">The Seven Husbands of Evelyn Hugo</h5>
-                        <p class="card-text">by Taylor Jenkins Reid</p>
-                    </div>
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item text-success text-center fw-bold">$22.70</li>
-                    </ul>
-                    
-                </div>
-            </div>
-            </div>
-        </section>
-
-        <section class="sec-1b py-4">
-            <div class="row text-light">
-               <p class="text-center col-12 mt-5 fs-1 fw-bolder">Stay Updated</p>
-               <p class="col-12 text-center fs-4 fw-bold text-warning fst-italic">Get the latest book, author recommendation in your inbox.</p>
-               <div class="text-center text-light ">
-                   <input type="email" placeholder="Enter your Email" class="col-3 rounded-pill py-2 px-2 mx-3" >
-                   <button class="btn btn-primary rounded-pill">Subscribe</button>
-                </div>
-            </div>
-        </section>
-<%- include('globals/footer', { footerData: footerData }) %>
+            <%- include('globals/footer', { footerData: footerData }) %>
+    </div>
 
 </body>
 
